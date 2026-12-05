@@ -1,0 +1,5 @@
+name: CI
+on: [pushame: Verifier fichiers
+        run: ls -l
+      - name: Build Docker
+        run: docker build -t mon-site .
